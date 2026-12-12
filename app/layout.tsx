@@ -42,7 +42,7 @@ export default function RootLayout({
             __html: JSON.stringify(websiteStructuredData),
           }}
         />
-        <GoogleAnalytics gaId="G-7ZSNC2QFYH" />
+        <GoogleAnalytics gaId="G-CRNH44ZBS4" />
         <LoadingProvider>
           <ClientThemeProvider>
             <LanguageProvider>
