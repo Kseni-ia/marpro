@@ -227,6 +227,11 @@ export default function OrderForm({ serviceType, onClose }: OrderFormProps) {
       }
 
       setSuccess(true)
+
+      if (/^\/Installation\/?$/i.test(window.location.pathname)) {
+        const { gtag } = window as Window & { gtag?: (command: 'event', name: string) => void }
+        gtag?.('event', 'ads_conversion_Formul__1')
+      }
       setTimeout(() => {
         onClose()
       }, 2000)
